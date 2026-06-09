@@ -1,0 +1,10 @@
+@"
+.venv/
+__pycache__/
+*.pkl
+*.jsonl
+*.jsonl.gz
+*.csv
+DB/candidates_cache.pkl
+DB/cache_meta.json
+"@ | Out-File -Encoding utf8 .gitignore
